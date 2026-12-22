@@ -21,7 +21,6 @@
 | `animation-vocabulary` | emilkowalski/skills | `skills/animation-vocabulary` | 2026-12-22 | 把模糊的动效描述翻译成准确术语 |
 | `apple-design` | emilkowalski/skills | `skills/apple-design` | 2026-12-22 | 苹果风格的界面设计与流畅动效（网页版） |
 | `ask-emil` | emilkowalski/skills | `skills/ask-emil` | 2026-12-22 | 问该用哪个 Emil skill（路由器，需手动调用） |
-| `ask-sonner` | emilkowalski/skills | `skills/ask-sonner` | 2026-12-22 | Sonner 提示弹窗库的用法 |
 | `break-ui` | emilkowalski/skills | `skills/break-ui` | 2026-12-22 | 用极端数据测试界面会不会被玩坏 |
 | `choreograph` | emilkowalski/skills | `skills/choreograph` | 2026-12-22 | 协调多个元素一起动画的顺序和重叠 |
 | `emil-design-eng` | emilkowalski/skills | `skills/emil-design-eng` | 2026-12-22 | Emil 主 skill：界面细节打磨、动画决策 |
@@ -37,7 +36,6 @@
 | `remove-animations` | emilkowalski/skills | `skills/remove-animations` | 2026-12-22 | 删掉不需要的动画 |
 | `review-animations` | emilkowalski/skills | `skills/review-animations` | 2026-12-22 | 严格检查现有动画（需手动调用） |
 | `ui-research` | emilkowalski/skills | `skills/ui-research` | 2026-12-22 | 动手前先研究现有产品和组件的做法 |
-| `write-swift` | emilkowalski/skills | `skills/write-swift` | 2026-12-22 | 写好现代 Swift 代码 |
 
 另外装的不是 skill 的工具：
 
