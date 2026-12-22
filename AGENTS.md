@@ -38,6 +38,10 @@ Pick the design skill by task, without waiting to be asked:
 - `taste-skill` and `frontend-design` only when the user names them.
 - After any `impeccable` optimization that changed code, run the `ponytail-review` skill on those changes without waiting to be asked. Report its findings as a numbered list and ask which to fix. Do not change any code until the user picks.
 
+## Skill record
+
+Skills live on the user's computer, not in this repo. `SKILLS.md` is the record of every skill installed and where it came from. Whenever you install or remove a skill, update the table in `SKILLS.md` in the same step (name, source repo, path, date, purpose), then run `bash install-global.sh`.
+
 ## Keeping this file short
 
 When you add to AGENTS.md or CLAUDE.md and it goes over 100 lines, tell the user and offer a trimmed version under 100 lines. Do not trim it until they agree.

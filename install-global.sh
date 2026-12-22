@@ -1,16 +1,27 @@
 #!/usr/bin/env bash
-# Installs this repo's skills and rules for Claude Code and Codex, for every project on this computer.
-# Run from the repo root: bash install-global.sh   (safe to run again to update)
+# Installs the skills listed in SKILLS.md (downloaded from their source repos) plus the rules in AGENTS.md,
+# for Claude Code and Codex, for every project on this computer.
+# Run from the repo root: bash install-global.sh   (safe to run again to update everything to latest)
 set -euo pipefail
 cd "$(dirname "$0")"
 
+work=$(mktemp -d); trap 'rm -rf "$work"' EXIT
 mkdir -p ~/.claude/skills ~/.agents/skills ~/.codex
-for s in .claude/skills/*/; do
-  name=$(basename "$s")
+count=0
+
+# Rows look like: | `name` | owner/repo | `path/in/repo` | date | purpose |
+while IFS='|' read -r _ name repo path _; do
+  name=$(echo "$name" | tr -d '` '); repo=$(echo "$repo" | tr -d ' '); path=$(echo "$path" | tr -d '` ')
+  [[ "$repo" == */* && -n "$name" && -n "$path" ]] || continue
+  dir="$work/${repo//\//__}"
+  [ -d "$dir" ] || git clone -q --depth 1 "https://github.com/$repo.git" "$dir"
+  [ -d "$dir/$path" ] || { echo "SKIP $name: $path not found in $repo" >&2; continue; }
   rm -rf ~/.claude/skills/"$name"
-  cp -R "$s" ~/.claude/skills/"$name"
+  cp -R "$dir/$path" ~/.claude/skills/"$name"
   ln -sfn ~/.claude/skills/"$name" ~/.agents/skills/"$name"   # Codex reads ~/.agents/skills
-done
+  echo "installed $name  ($repo @ $(git -C "$dir" rev-parse --short HEAD))"
+  count=$((count+1))
+done < <(grep -E '^\| `' SKILLS.md)
 
 # Put the rules between markers so a re-run replaces them and anything else in the file is kept.
 add_rules() {
@@ -23,4 +34,4 @@ add_rules() {
 add_rules ~/.claude/CLAUDE.md
 add_rules ~/.codex/AGENTS.md
 
-echo "Done: $(ls .claude/skills | wc -l | tr -d ' ') skills + rules installed for Claude Code and Codex."
+echo "Done: $count skills + rules installed for Claude Code and Codex."
