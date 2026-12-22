@@ -44,4 +44,12 @@ foreach ($f in @((Join-Path $home_ '.claude\CLAUDE.md'), (Join-Path $home_ '.cod
   $old = [regex]::Replace($old, '(?s)<!-- my-skills start -->.*?<!-- my-skills end -->\r?\n?', '')
   [IO.File]::WriteAllText($f, $old + "<!-- my-skills start -->`n" + $rules + "`n<!-- my-skills end -->`n", $utf8)
 }
+# earshot tool (the earshot skills need it). Must come from GitHub: the PyPI name belongs to another project.
+$py = Get-Command python -ErrorAction SilentlyContinue
+if (-not $py) { $py = Get-Command py -ErrorAction SilentlyContinue }
+if ($py) {
+  & $py.Source -m pip install -q "earshot @ git+https://github.com/Leonxlnx/earshot"
+  if ($LASTEXITCODE -ne 0) { Write-Warning 'earshot tool not installed (pip failed)' }
+} else { Write-Warning 'Python not found, earshot tool skipped. Install Python 3.10+ from python.org, then re-run.' }
+
 Write-Host "Done: $count skills + rules installed for Claude Code and Codex."

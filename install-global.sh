@@ -34,4 +34,9 @@ add_rules() {
 add_rules ~/.claude/CLAUDE.md
 add_rules ~/.codex/AGENTS.md
 
+# earshot tool (the earshot skills need it). Must come from GitHub: the PyPI name belongs to another project.
+if command -v python3 >/dev/null; then
+  python3 -m pip install -q "earshot @ git+https://github.com/Leonxlnx/earshot" || echo "WARN: earshot tool not installed (pip failed)" >&2
+else echo "WARN: python3 not found, earshot tool skipped" >&2; fi
+
 echo "Done: $count skills + rules installed for Claude Code and Codex."

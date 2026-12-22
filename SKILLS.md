@@ -36,7 +36,10 @@
 | `remove-animations` | emilkowalski/skills | `skills/remove-animations` | 2026-12-22 | 删掉不需要的动画 |
 | `review-animations` | emilkowalski/skills | `skills/review-animations` | 2026-12-22 | 严格检查现有动画（需手动调用） |
 | `ui-research` | emilkowalski/skills | `skills/ui-research` | 2026-12-22 | 动手前先研究现有产品和组件的做法 |
+| `earshot` | Leonxlnx/earshot | `skills/earshot` | 2026-12-22 | 用文字描述生成音效（需要 earshot Python 工具） |
+| `real-sound` | Leonxlnx/earshot | `skills/real-sound` | 2026-12-22 | 给用代码做的视频配完整音轨 |
 
 另外装的不是 skill 的工具：
 
 - Codegraph（`colbymchenry/codegraph`，MCP 服务器，2026-11-19）：分析代码结构。云端用 `.mcp.json` 接入，电脑上用 `npx @colbymchenry/codegraph` 安装。
+- earshot 工具本体（`Leonxlnx/earshot`，Python 程序，2026-12-22）：上面两个 earshot skill 靠它生成声音，约 440MB。安装脚本会用 `pip install "earshot @ git+https://github.com/Leonxlnx/earshot"` 装（必须从 GitHub 装，PyPI 上的同名包是别人的项目）。需要 Python 3.10 以上；输出 ogg/mp3 另需 ffmpeg。
