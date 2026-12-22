@@ -40,7 +40,7 @@ Pick the design skill by task, without waiting to be asked:
 
 ## Skill record
 
-Skills live on the user's computer, not in this repo. `SKILLS.md` is the record of every skill installed and where it came from. Whenever you install or remove a skill, update the table in `SKILLS.md` in the same step (name, source repo, path, date, purpose), then run `bash install-global.sh`.
+Skills live on the user's computer, not in this repo. `SKILLS.md` is the record of every skill installed and where it came from. Whenever you install or remove a skill, update the table in `SKILLS.md` in the same step (name, source repo, path, date, purpose), then run the installer.
 
 ## Keeping this file short
 
@@ -48,4 +48,4 @@ When you add to AGENTS.md or CLAUDE.md and it goes over 100 lines, tell the user
 
 ## Updating the computer-wide install
 
-When the user asks to update or reinstall their skills and rules on this computer (in any wording), do it for them: in the clone of `xiaohongshucourse/new`, run `git pull`, then `bash install-global.sh`, and tell them what changed.
+When the user asks to update or reinstall their skills and rules on this computer (in any wording), do it for them: in the clone of `xiaohongshucourse/new`, run `git pull`, then the installer (`bash install-global.sh` on Mac/Linux, `powershell -ExecutionPolicy Bypass -File install-global.ps1` on Windows; the user is on Windows), and tell them what changed.
