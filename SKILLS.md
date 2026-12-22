@@ -15,6 +15,29 @@
 | `ponytail-debt` | DietrichGebert/ponytail | `skills/ponytail-debt` | 2026-11-22 | 列出代码里的偷懒捷径 |
 | `ponytail-gain` | DietrichGebert/ponytail | `skills/ponytail-gain` | 2026-11-22 | 展示节省效果 |
 | `ponytail-help` | DietrichGebert/ponytail | `skills/ponytail-help` | 2026-11-22 | 使用说明 |
+| `animate` | emilkowalski/skills | `skills/animate` | 2026-12-22 | 从头做一个动画，选对曲线、时长、属性 |
+| `animate-expo` | emilkowalski/skills | `skills/animate-expo` | 2026-12-22 | 手机 App（React Native / Expo）的动画 |
+| `animation-performance` | emilkowalski/skills | `skills/animation-performance` | 2026-12-22 | 让网页动画不卡顿 |
+| `animation-vocabulary` | emilkowalski/skills | `skills/animation-vocabulary` | 2026-12-22 | 把模糊的动效描述翻译成准确术语 |
+| `apple-design` | emilkowalski/skills | `skills/apple-design` | 2026-12-22 | 苹果风格的界面设计与流畅动效（网页版） |
+| `ask-emil` | emilkowalski/skills | `skills/ask-emil` | 2026-12-22 | 问该用哪个 Emil skill（路由器，需手动调用） |
+| `ask-sonner` | emilkowalski/skills | `skills/ask-sonner` | 2026-12-22 | Sonner 提示弹窗库的用法 |
+| `break-ui` | emilkowalski/skills | `skills/break-ui` | 2026-12-22 | 用极端数据测试界面会不会被玩坏 |
+| `choreograph` | emilkowalski/skills | `skills/choreograph` | 2026-12-22 | 协调多个元素一起动画的顺序和重叠 |
+| `emil-design-eng` | emilkowalski/skills | `skills/emil-design-eng` | 2026-12-22 | Emil 主 skill：界面细节打磨、动画决策 |
+| `find-animation-opportunities` | emilkowalski/skills | `skills/find-animation-opportunities` | 2026-12-22 | 找出哪些地方该加动画，哪些不该加 |
+| `fix-layout-shift` | emilkowalski/skills | `skills/fix-layout-shift` | 2026-12-22 | 修复加载时内容跳动 |
+| `gestures` | emilkowalski/skills | `skills/gestures` | 2026-12-22 | 拖动、滑动、底部抽屉等手势交互 |
+| `improve-animations` | emilkowalski/skills | `skills/improve-animations` | 2026-12-22 | 检查整个项目的动画，给出优先级改进方案 |
+| `interrupt-ui` | emilkowalski/skills | `skills/interrupt-ui` | 2026-12-22 | 让每个动画都能被中途打断 |
+| `learn-taste` | emilkowalski/skills | `skills/learn-taste` | 2026-12-22 | 把你的设计修改意见整理成规则（需手动调用） |
+| `mobile-native` | emilkowalski/skills | `skills/mobile-native` | 2026-12-22 | 让网页在手机上更像原生 App |
+| `pick-ui-library` | emilkowalski/skills | `skills/pick-ui-library` | 2026-12-22 | 为前端任务挑选合适的组件库 |
+| `prototype` | emilkowalski/skills | `skills/prototype` | 2026-12-22 | 同时做出多个不同版本，用选择器对比 |
+| `remove-animations` | emilkowalski/skills | `skills/remove-animations` | 2026-12-22 | 删掉不需要的动画 |
+| `review-animations` | emilkowalski/skills | `skills/review-animations` | 2026-12-22 | 严格检查现有动画（需手动调用） |
+| `ui-research` | emilkowalski/skills | `skills/ui-research` | 2026-12-22 | 动手前先研究现有产品和组件的做法 |
+| `write-swift` | emilkowalski/skills | `skills/write-swift` | 2026-12-22 | 写好现代 Swift 代码 |
 
 另外装的不是 skill 的工具：
 
