@@ -38,6 +38,7 @@
 | `ui-research` | emilkowalski/skills | `skills/ui-research` | 2026-12-22 | 动手前先研究现有产品和组件的做法 |
 | `earshot` | Leonxlnx/earshot | `skills/earshot` | 2026-12-22 | 用文字描述生成音效（需要 earshot Python 工具） |
 | `real-sound` | Leonxlnx/earshot | `skills/real-sound` | 2026-12-22 | 给用代码做的视频配完整音轨 |
+| `book-to-skill` | virgiliojr94/book-to-skill | `.` | 2026-12-30 | 把本地的书或文档（PDF、EPUB、Word 等）提炼成 agent skill（整个仓库都会复制，约 3MB） |
 
 另外装的不是 skill 的工具：
 
